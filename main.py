@@ -14,6 +14,8 @@ os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
 import logging
 
+import utils.transport
+import utils.session
 def get_gold_docs(samples: List, dataset_name: str = None) -> List:
     gold_docs = []
     for sample in samples:
